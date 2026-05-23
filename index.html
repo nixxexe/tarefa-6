@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"></script>
+</head>
+<body>
+        <h2>Lanchonete</h2>
+
+    <select onchange="selecionarLanche()">
+    <option value="">Selecione um lanche</option>
+    <option value="hamburguer">Hambúrguer</option>
+    <option value="pizza">Pizza</option>
+    <option value="cachorroQuente">Cachorro Quente</option>
+    </select>
+
+    <p>Preço: R$ <span id="preco">0</span></p>
+
+    <button onclick="adicionarPedido()">Adicionar</button>
+
+    <p>Total: R$ <span id="total">0</span></p>
+
+    <p id="mensagem"></p>
+
+</body>
+</html>
